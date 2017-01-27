@@ -39,7 +39,7 @@
 
 ## Sidosryhmät (Stakeholders) ja profiilikuvaukset (Profile descriptions)
 
-[Profiili Otto](profiili-otto)
+[Profiilikuvaukset](Profiilikuvaukset)
 
 # Opiskelija Otto
 
