@@ -25,12 +25,12 @@ Insinööriopiskelija on kotonaan elektronisten laitteiden keskellä. Työkalut 
   * 29 vuotias insinööriopiskelija. 
   * Antti on myös valmistumassa insinööriksi. Antti miettii vielä että missä vaiheessa tekee oman opinnäytetyönsä.
 
-  * Arvo: Asiakas. Potentiaalinen valmis tuote.
+  * Arvo: Asiakas, vertainen.
 
 
 ### Ryhmä/segmentti:
 
-Asiakas
+Vertainen
 
 ### Välineet ja vehkeet:
 
