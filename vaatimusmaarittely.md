@@ -44,7 +44,7 @@
 # Opiskelija Otto
 
 
-![]()
+![](http://www.simpsonit.org/kuvat/hahmot/otto-mann.png)
 
   * 28 vuotias insinööriopiskelija. 
   * Otto on valmistumassa insinööriksi. Oton tarvitsee enää tehdä opinnäytetyö. Otto on lahjakas insinööri.
