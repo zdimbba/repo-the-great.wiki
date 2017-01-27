@@ -39,7 +39,7 @@
 
 ## Sidosryhmät (Stakeholders) ja profiilikuvaukset (Profile descriptions)
 
-
+[Profiili Otto](profiili-otto)
 
 # Opiskelija Otto
 
@@ -48,6 +48,25 @@
 
   * 28 vuotias insinööriopiskelija. 
   * Otto on valmistumassa insinööriksi. Oton tarvitsee enää tehdä opinnäytetyö. Otto on lahjakas insinööri.
+
+  * Arvo: Asiakas. Potentiaalinen valmis tuote.
+
+
+### Ryhmä/segmentti:
+
+Asiakas
+
+### Välineet ja vehkeet:
+
+Töissä käytössä monipuoliset tietotekniset välineet. Kotona paljon viihde-elektroniikkaa joissa käytetään suoratoistopalveluita. Harrastusmielessä on tehnyt myös joitain kotiautomaatiosovelluksia
+
+# Opiskelija Antti
+
+
+![](https://mobilapk.com/wp-content/uploads/2015/03/Download-Adventure-Time-Game-Wizard-Mod-Apk.jpg)
+
+  * 29 vuotias insinööriopiskelija. 
+  * Antti on myös valmistumassa insinööriksi. Antti miettii vielä että missä vaiheessa tekee oman opinnäytetyönsä.
 
   * Arvo: Asiakas. Potentiaalinen valmis tuote.
 
