@@ -145,7 +145,7 @@ Opiskelija alkaa työstämään opinnäytetyötä. Toiveena selvitä urakasta su
 
 
 
-![](https://openclipart.org/image/800px/svg_to_png/236916/1452485143.png&disposition=attachment)
+![]()
 
 
 ## Tärkeimmät tunnistetut ominaisuudet (Features)
@@ -178,7 +178,7 @@ Opiskelija alkaa työstämään opinnäytetyötä. Toiveena selvitä urakasta su
 
 ### Yleinen sijoittelunäkymä (Deployment diagram )
 
-![](https://openclipart.org/image/800px/svg_to_png/17266/berteh-flow-diagram-symbols.png&disposition=attachment)
+![]()
 
 
 # Arkkitehtuuriin/teknologiaan liityvät vaatimukset
@@ -197,7 +197,7 @@ Opiskelija alkaa työstämään opinnäytetyötä. Toiveena selvitä urakasta su
 
 ER-kaavio
 
-![](https://openclipart.org/image/800px/svg_to_png/17266/berteh-flow-diagram-symbols.png&disposition=attachment)
+![]()
 
 
 # Testauksen vaatimukset (Testing requirements)
