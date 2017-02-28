@@ -23,14 +23,17 @@
 
 
 ### Palvelukuvaus
+Sähköinen opinnäytetyön arviointityökalu. Suunnitellaan sovellus jolla pyritään pois paperikeskeisestä arviointiprosessista.
 
  
 
 ### Vaatimusmäärittelytyön tilaaja
+Kyberturvallisuuslinjan koulutusvastaava Karo Saharinen
 
  
 
 ### Vaatimusmäärittelyn toimittaja
+Timo Kannus. K9296.
 
 
 ## Asiakastarina
