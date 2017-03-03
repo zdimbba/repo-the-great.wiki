@@ -49,13 +49,13 @@ Timo Kannus. K9296.
 
 
 
-![]()
+![](https://i.imgur.com/nd1XOHh.png)
 
 ## Asiakaspolku (Customer Journey)
 
 Opiskelija alkaa työstämään opinnäytetyötä. Toiveena selvitä urakasta suhteellisen vähällä lisätyöllä. Tarkoittaa siis vähemmän paperille tulostamista jne. Opinnäytetyön arviointi digitalisoidaan ja tehdään myös arvioijille yksinkertaisemmaksi sekä yhtenäisemmäksi.
 
-![](https://i.imgur.com/nd1XOHh.png)
+![]()
 
 
 ## Tuotteen yleisiä vaatimuksia ja rajoituksia (General Requirements and restrictions)
