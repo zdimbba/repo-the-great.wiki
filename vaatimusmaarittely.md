@@ -53,8 +53,7 @@ Timo Kannus. K9296.
 
 ## Asiakaspolku (Customer Journey)
 
-Opiskelija alkaa työstämään opinnäytetyötä. Toiveena selvitä urakasta suhteellisen vähällä lisätyöllä. Tarkoittaa siis vähemmän paperille tulostamista jne. Opinnäytetyön arviointi digitalisoidaan ja tehdään myös arvioijille yksinkertaisemmaksi sekä yhtenäisemmäksi.
-
+Opiskelija on saanut opinnäytetyönsä valmiiksi ja toimittaa sen arvioitavaksi.
 ![]()
 
 
