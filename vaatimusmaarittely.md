@@ -49,7 +49,7 @@ Timo Kannus. K9296.
 
 
 
-![](http://imgur.com/a/xPJFP)
+![](http://imgur.com/PsZyO1j.png)
 
 ## Asiakaspolku (Customer Journey)
 
