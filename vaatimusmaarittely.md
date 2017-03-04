@@ -53,8 +53,8 @@ Otto Opiskelija on saanut opinnäytetyönsä tehtyä. Otto avaa OPN arviointi so
 
 ## Asiakaspolku (Customer Journey)
 
-Opiskelija on saanut opinnäytetyönsä valmiiksi ja toimittaa sen arvioitavaksi.
-![]()
+Oppilas on saanut tehtäväkseen opinnäytetyön tilaajalta. Työn tehtyään oppilas lataa työnsä OPN arviointipalveluun. Koulutusvastaava saa tiedon opinnäytetyön saapumisesta. Opinnäytetyö siirtyy arvioitavaksi. Opinnäytetyöhön tehdään korjaus- ja parannusehdotuksia. Oppilas saa tiedon näistä ja tekee tarvittavat korjaukset. Edellä mainittu kierros tehdään niin monta kertaa kun on tarpeen ja lopulta työ on arvioitu ja valmis.
+![](http://imgur.com/ztCdn4z.png)
 
 
 ## Tuotteen yleisiä vaatimuksia ja rajoituksia (General Requirements and restrictions)
