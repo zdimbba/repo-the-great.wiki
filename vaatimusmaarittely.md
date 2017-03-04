@@ -37,7 +37,7 @@ Timo Kannus. K9296.
 
 
 ## Asiakastarina
-
+Otto Opiskelija on saanut opinnäytetyönsä tehtyä. Otto avaa OPN arviointi sovelluksen ja kirjautuu sisään. Otto palauttaa opinnäytetyönsä ja toivoo parasta. Muutaman päivän kuluttua Otto saa sähköpostia että työssä olisi hieman korjattavaa. Otto avaa sovelluksen ja tarkastaa palautetusta työstään arvostelijoiden jättämät kommentit. Kommenteista/parannusehdotuksista viisastuneena Otto tekee tarvittavat muutokset ja merkkaa työnsä muokatuksi. Aikaa kuluu ja Otto saa ilmoituksen että opinnäytetyö on nyt arvioitu ja työ on valmis. Onneksi olkoon Otto! Olet suorittanut tutkintosi!
 
 
 ## Sidosryhmät (Stakeholders) ja profiilikuvaukset (Profile descriptions)
