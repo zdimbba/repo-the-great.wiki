@@ -68,7 +68,7 @@ Oppilas on saanut tehtäväkseen opinnäytetyön tilaajalta. Työn tehtyään op
 ## Yleiset käyttötapaukset (General Use Cases)
 
 ![](http://imgur.com/XAd3XjQ.png)
-[Use case 1](Usecase1)
+[Use case 1](Use case 1)
 
 
 ## Palveluun liittyvät toiminnalliset vaatimukset (Functional Requirements)
