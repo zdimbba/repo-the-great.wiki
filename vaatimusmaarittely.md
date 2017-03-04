@@ -64,11 +64,14 @@ Oppilas on saanut tehtäväkseen opinnäytetyön tilaajalta. Työn tehtyään op
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
-| GENREQ001 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| GENREQ002 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| GENREQ003 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| GENREQ004 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| GENREQ005 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
+| GENTV01 | Sovelluksen tulee ilmoittaa toiselle osapuolelle kuittauksesta. |
+| GENTV02 | Sovelluksen tulee ilmoittaa jos tarkastus, kommentointi yms ei tapahdu x ajan kuluessa. |
+| GENTV03 | Oppilaan tulee antaa opinnäytetyön tilaajan tiedot. |
+| GENTV04 | Oppilaan tulee antaa vertaisarvioijan tiedot. |
+| GENTV05 | Oppilaan pitää pystyä muuttamaan vertaisarvioijan tietoja jos jotakin odottamatonta tapahtuu. |
+| GENTV06 | Opinnäytetyö pitää pystyä poistamaan. |
+| GENTV07 | Koulutusvastaavan pitää pystyä muokkaamaan arvioijien tietoja. |
+| GENTV08 | Opinnäytetyö pitää olla luettavissa ilman että kukaan joutuu lataamaan koneelleen yhtään mitään. |
 
 
 
@@ -82,52 +85,39 @@ Oppilas on saanut tehtäväkseen opinnäytetyön tilaajalta. Työn tehtyään op
 ## Palveluun liittyvät toiminnalliset vaatimukset (Functional Requirements)
 
 
-| Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
-|:-:|:-:|:-:|:-:|
-| REQ001 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| REQ002 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| REQ003 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| REQ004 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| REQ005 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
+| GENTV01 | Sovelluksen tulee ilmoittaa toiselle osapuolelle kuittauksesta. |
+| GENTV02 | Sovelluksen tulee ilmoittaa jos tarkastus, kommentointi yms ei tapahdu x ajan kuluessa. |
+| GENTV03 | Oppilaan tulee antaa opinnäytetyön tilaajan tiedot. |
+| GENTV04 | Oppilaan tulee antaa vertaisarvioijan tiedot. |
+| GENTV05 | Oppilaan pitää pystyä muuttamaan vertaisarvioijan tietoja jos jotakin odottamatonta tapahtuu. |
+| GENTV06 | Opinnäytetyö pitää pystyä poistamaan. |
+| GENTV07 | Koulutusvastaavan pitää pystyä muokkaamaan arvioijien tietoja. |
+| GENTV08 | Opinnäytetyö pitää olla luettavissa ilman että kukaan joutuu lataamaan koneelleen yhtään mitään. |
 
 
 ## Palveluun liittyvät ei-toiminnalliset vaatimukset (Non Functional Requirements)
 
+| GENETV01 | Sovelluksen pitää toimia kaikilla selaimilla. |
+| GENETV02 | Sovelluksen tulee toimia myös muualla kuin vain JAMKin verkossa. |
+| GENETV03 | Sovelluksen pitää päästä JAMKin tietokantaan. |
+| GENETV04 | Sovelluksen tulee ilmoittaa sähköpostilla oleellisille osapuolille tapahtuvista muutoksista. |
 
 
 ### Suorituskyky? (Performance)
 
+| GENESK01 | Ruuhkanhallinta hyvin oleellinen. |
 
-
-| Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
-|:-:|:-:|:-:|:-:|
-| REQ00x | Vaatimus? | Suorituskyky | Kuka vastaa | 
-| REQ00x | Vaatimus? | Suorituskyky | Kuka vastaa | 
-| REQ00x | Vaatimus? | Suorituskyky | Kuka vastaa | 
 
 ### Luotettavuus?
 
-
-
-| Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
-|:-:|:-:|:-:|:-:|
-| REQ00x | Vaatimus? | Luotettavuus | Kuka vastaa | 
-| REQ00x | Vaatimus? | Luotettavuus | Kuka vastaa | 
-| REQ00x | Vaatimus? | Luotettavuus | Kuka vastaa | 
+| GENELU01 | Tarpeeksi varmuuskopioita ja varmuuskopioiden varmuuskopioita. |
 
 
 ### Tietoturva?
 
-
-
-| Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
-|:-:|:-:|:-:|:-:|
-| REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
-| REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
-| REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
-| REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
-| REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
-| REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
+| GENETT05 | Yhteyden tulee olla aina salattu. |
+| GENETT06 | Oleellisten osapuolien tietojen muokkaus vain JAMKin verkossa. |
+| GENETT07 | Todennuksen tulee olla kaksi-vaiheinen. |
 
 ### Käytettävyys
 
