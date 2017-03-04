@@ -12,8 +12,9 @@ Laatija Timo Kannus
 Prosessi Valmistuneen opinnäytetyön ensimmäinen tarkastus/arviointi.
 Käyttäjäroolit
 
-rooli 1 Oppilas. Luku- ja kirjoitusoikeudet.
-rooli 2 Arvostelija 1. Luku- ja kirjoitusoikeudet.
+Rooli 1 Oppilas. Luku- ja kirjoitusoikeudet.
+
+Rooli 2 Arvostelija 1. Luku- ja kirjoitusoikeudet.
 
 Esitiedot/ehdot
 
