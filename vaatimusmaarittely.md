@@ -62,8 +62,8 @@ Oppilas on saanut tehtäväkseen opinnäytetyön tilaajalta. Työn tehtyään op
  
 
 
-| Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
-|:-:|:-:|:-:|:-:|
+| Id | Vaatimuksen kuvaus |
+|:-:|:-:|
 | GENTV01 | Sovelluksen tulee ilmoittaa toiselle osapuolelle kuittauksesta. |
 | GENTV02 | Sovelluksen tulee ilmoittaa jos tarkastus, kommentointi yms ei tapahdu x ajan kuluessa. |
 | GENTV03 | Oppilaan tulee antaa opinnäytetyön tilaajan tiedot. |
@@ -84,7 +84,8 @@ Oppilas on saanut tehtäväkseen opinnäytetyön tilaajalta. Työn tehtyään op
 
 ## Palveluun liittyvät toiminnalliset vaatimukset (Functional Requirements)
 
-
+| Id | Vaatimuksen kuvaus |
+|:-:|:-:|
 | GENTV01 | Sovelluksen tulee ilmoittaa toiselle osapuolelle kuittauksesta. |
 | GENTV02 | Sovelluksen tulee ilmoittaa jos tarkastus, kommentointi yms ei tapahdu x ajan kuluessa. |
 | GENTV03 | Oppilaan tulee antaa opinnäytetyön tilaajan tiedot. |
@@ -96,7 +97,8 @@ Oppilas on saanut tehtäväkseen opinnäytetyön tilaajalta. Työn tehtyään op
 
 
 ## Palveluun liittyvät ei-toiminnalliset vaatimukset (Non Functional Requirements)
-
+| Id | Vaatimuksen kuvaus |
+|:-:|:-:|
 | GENETV01 | Sovelluksen pitää toimia kaikilla selaimilla. |
 | GENETV02 | Sovelluksen tulee toimia myös muualla kuin vain JAMKin verkossa. |
 | GENETV03 | Sovelluksen pitää päästä JAMKin tietokantaan. |
@@ -104,17 +106,20 @@ Oppilas on saanut tehtäväkseen opinnäytetyön tilaajalta. Työn tehtyään op
 
 
 ### Suorituskyky? (Performance)
-
+| Id | Vaatimuksen kuvaus |
+|:-:|:-:|
 | GENESK01 | Ruuhkanhallinta hyvin oleellinen. |
 
 
 ### Luotettavuus?
-
+| Id | Vaatimuksen kuvaus |
+|:-:|:-:|
 | GENELU01 | Tarpeeksi varmuuskopioita ja varmuuskopioiden varmuuskopioita. |
 
 
 ### Tietoturva?
-
+| Id | Vaatimuksen kuvaus |
+|:-:|:-:|
 | GENETT05 | Yhteyden tulee olla aina salattu. |
 | GENETT06 | Oleellisten osapuolien tietojen muokkaus vain JAMKin verkossa. |
 | GENETT07 | Todennuksen tulee olla kaksi-vaiheinen. |
