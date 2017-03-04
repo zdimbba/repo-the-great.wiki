@@ -59,19 +59,9 @@ Oppilas on saanut tehtäväkseen opinnäytetyön tilaajalta. Työn tehtyään op
 
 ## Tuotteen yleisiä vaatimuksia ja rajoituksia (General Requirements and restrictions)
 
- 
-
 
 | Id | Vaatimuksen kuvaus |
 |:-:|:-:|
-| GENTV01 | Sovelluksen tulee ilmoittaa toiselle osapuolelle kuittauksesta. |
-| GENTV02 | Sovelluksen tulee ilmoittaa jos tarkastus, kommentointi yms ei tapahdu x ajan kuluessa. |
-| GENTV03 | Oppilaan tulee antaa opinnäytetyön tilaajan tiedot. |
-| GENTV04 | Oppilaan tulee antaa vertaisarvioijan tiedot. |
-| GENTV05 | Oppilaan pitää pystyä muuttamaan vertaisarvioijan tietoja jos jotakin odottamatonta tapahtuu. |
-| GENTV06 | Opinnäytetyö pitää pystyä poistamaan. |
-| GENTV07 | Koulutusvastaavan pitää pystyä muokkaamaan arvioijien tietoja. |
-| GENTV08 | Opinnäytetyö pitää olla luettavissa ilman että kukaan joutuu lataamaan koneelleen yhtään mitään. |
 
 
 
