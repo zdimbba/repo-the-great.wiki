@@ -2,7 +2,7 @@ Opinnäytetyön ensimmäisen version palautus.
 
 Oppilas palauttaa tehdyn opinnäytetyön arvioitavaksi.
 
-Kuva
+![](http://imgur.com/JhkEuY4.png)
 
 
 
