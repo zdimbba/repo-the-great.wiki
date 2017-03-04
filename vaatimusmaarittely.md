@@ -70,6 +70,8 @@ Oppilas on saanut tehtäväkseen opinnäytetyön tilaajalta. Työn tehtyään op
 ![](http://imgur.com/XAd3XjQ.png)
 [Use case 1. Ensimmäinen kuittaus palautetusta ja arvioitavaksi saapumisesta.](Use case 1)
 
+![](http://imgur.com/Pd52fPZ.png)
+[Use case 2. Opinnäytetyön arviointi.](Use case 2)
 
 ## Palveluun liittyvät toiminnalliset vaatimukset (Functional Requirements)
 
