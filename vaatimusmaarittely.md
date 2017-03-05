@@ -5,9 +5,9 @@
 
 * [Asiakastarina](#asiakastarina)
 * [Sidosryhmät ja profiilikuvaukset](#sidosryhmät)
-* [Sidosryhmäkuva](#sidosryhmäkuva (stakeholder-map))
-* [Asiakaspolku](#asiakaspolku (customer-journey))
-* [Yleinen käyttötapaus](#yleiset käyttötapaukset (general use cases))
+* [Sidosryhmäkuva](#sidosryhmäkuva-(stakeholder-map))
+* [Asiakaspolku](#asiakaspolku-(customer-journey))
+* [Yleinen käyttötapaus](#yleiset-käyttötapaukset-(general-use-cases))
 * [Yleiset toiminnalliset vaatimukset](#palveluun liittyvät toiminnalliset vaatimukset (functional requirements))
 * [Yleiset ei-toiminnalliset vaatimukset](#palveluun liittyvät ei-toiminnalliset vaatimukset (non functional requirements))
 * [Palvelu MockUp](#palvelu mockup-prototyyppi)
