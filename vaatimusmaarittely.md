@@ -3,16 +3,16 @@
 
 ## Sisällysluettelo
 
-* Asiakastarina
-* Sidosryhmät ja profiilikuvaukset
-* Sidosryhmäkuva
-* Asiakaspolku
-* Yleinen käyttötapaus
-* Yleiset toiminnalliset vaatimukset
-* Yleiset ei-toiminnalliset vaatimukset
-* Palvelu MockUp
-* Tärkeimmät ominaisuudet
-* Lähteet
+* [Asiakastarina](Asiakastarina)
+* [Sidosryhmät ja profiilikuvaukset](Sidosryhmät (Stakeholders) ja profiilikuvaukset (Profile descriptions))
+* [Sidosryhmäkuva](Sidosryhmäkuva (Stakeholder-map))
+* [Asiakaspolku](Asiakaspolku (Customer-Journey))
+* [Yleinen käyttötapaus](Yleiset käyttötapaukset (General Use Cases))
+* [Yleiset toiminnalliset vaatimukset](Palveluun liittyvät toiminnalliset vaatimukset (Functional Requirements))
+* [Yleiset ei-toiminnalliset vaatimukset](Palveluun liittyvät ei-toiminnalliset vaatimukset (Non Functional Requirements))
+* [Palvelu MockUp](Palvelu MockUp-prototyyppi)
+* [Tärkeimmät ominaisuudet](Tärkeimmät tunnistetut ominaisuudet (Features))
+* [Lähteet](Dokumentit, standardit ja lähteet)
 
 ## Johdatus
 
