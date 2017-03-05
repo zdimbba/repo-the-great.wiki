@@ -5,14 +5,14 @@
 
 * [Asiakastarina](#asiakastarina)
 * [Sidosryhmät ja profiilikuvaukset](#sidosryhm%C3%A4t-stakeholders-ja-profiilikuvaukset-profile-descriptions)
-* [Sidosryhmäkuva](#sidosryhmäkuva (stakeholder map))
-* [Asiakaspolku](#asiakaspolku (customer journey))
-* [Yleinen käyttötapaus](#yleiset käyttötapaukset (general use cases))
-* [Yleiset toiminnalliset vaatimukset](#palveluun liittyvät toiminnalliset vaatimukset (functional requirements))
-* [Yleiset ei-toiminnalliset vaatimukset](#palveluun liittyvät ei-toiminnalliset vaatimukset (non functional requirements))
-* [Palvelu MockUp](#palvelu mockup-prototyyppi)
-* [Tärkeimmät ominaisuudet](#tärkeimmät tunnistetut ominaisuudet (features))
-* [Lähteet](#dokumentit, standardit ja lähteet)
+* [Sidosryhmäkuva](#sidosryhm%C3%A4kuva-stakeholder-map)
+* [Asiakaspolku](#asiakaspolku-customer-journey)
+* [Yleinen käyttötapaus](#yleiset-k%C3%A4ytt%C3%B6tapaukset-general-use-cases)
+* [Yleiset toiminnalliset vaatimukset](#palveluun-liittyv%C3%A4t-toiminnalliset-vaatimukset-functional-requirements)
+* [Yleiset ei-toiminnalliset vaatimukset](#palveluun-liittyv%C3%A4t-ei-toiminnalliset-vaatimukset-non-functional-requirements)
+* [Palvelu MockUp](#palvelu-mockup-prototyyppi)
+* [Tärkeimmät ominaisuudet](#t%C3%A4rkeimm%C3%A4t-tunnistetut-ominaisuudet-features)
+* [Lähteet](#dokumentit-standardit-ja-l%C3%A4hteet)
 
 ## Johdatus
 
