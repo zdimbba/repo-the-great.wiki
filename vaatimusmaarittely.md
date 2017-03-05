@@ -4,10 +4,10 @@
 ## Sisällysluettelo
 
 * [Asiakastarina](#asiakastarina)
-* [Sidosryhmät ja profiilikuvaukset](#sidosryhmät)
-* [Sidosryhmäkuva](#sidosryhmäkuva-(stakeholder-map))
-* [Asiakaspolku](#asiakaspolku-(customer-journey))
-* [Yleinen käyttötapaus](#yleiset-käyttötapaukset-(general-use-cases))
+* [Sidosryhmät ja profiilikuvaukset](#sidosryhmät (stakeholders) ja profiilikuvaukset (profile descriptions))
+* [Sidosryhmäkuva](#sidosryhmäkuva (stakeholder map))
+* [Asiakaspolku](#asiakaspolku (customer journey))
+* [Yleinen käyttötapaus](#yleiset käyttötapaukset (general use cases))
 * [Yleiset toiminnalliset vaatimukset](#palveluun liittyvät toiminnalliset vaatimukset (functional requirements))
 * [Yleiset ei-toiminnalliset vaatimukset](#palveluun liittyvät ei-toiminnalliset vaatimukset (non functional requirements))
 * [Palvelu MockUp](#palvelu mockup-prototyyppi)
@@ -42,13 +42,13 @@ Otto Opiskelija on saanut opinnäytetyönsä tehtyä. Otto avaa OPN arviointi so
 [Profiilikuvaukset](Profiilikuvaukset)
 
 
-## Sidosryhmäkuva (Stakeholder-map)
+## Sidosryhmäkuva (Stakeholder map)
 
 
 
 ![](http://imgur.com/PsZyO1j.png)
 
-## Asiakaspolku (Customer-Journey)
+## Asiakaspolku (Customer Journey)
 
 Oppilas on saanut tehtäväkseen opinnäytetyön tilaajalta. Työn tehtyään oppilas lataa työnsä OPN arviointipalveluun. Koulutusvastaava saa tiedon opinnäytetyön saapumisesta. Opinnäytetyö siirtyy arvioitavaksi. Opinnäytetyöhön tehdään korjaus- ja parannusehdotuksia. Oppilas saa tiedon näistä ja tekee tarvittavat korjaukset. Edellä mainittu kierros tehdään niin monta kertaa kun on tarpeen ja lopulta työ on arvioitu ja valmis.
 ![](http://imgur.com/ztCdn4z.png)
