@@ -54,13 +54,6 @@ Oppilas on saanut tehtäväkseen opinnäytetyön tilaajalta. Työn tehtyään op
 ![](http://imgur.com/ztCdn4z.png)
 
 
-## Tuotteen yleisiä vaatimuksia ja rajoituksia (General Requirements and restrictions)
-
-
-| Id | Vaatimuksen kuvaus |
-|:-:|:-:|
-
-
 
 ## Yleiset käyttötapaukset (General Use Cases)
 
@@ -144,12 +137,6 @@ Oppilas on saanut tehtäväkseen opinnäytetyön tilaajalta. Työn tehtyään op
 | REQ00x | Vaatimus? | Testattavuus | Kuka vastaa | 
 | REQ00x | Vaatimus? | Testattavuus | Kuka vastaa | 
 
-
-
-# Tunnistetut riskit ja testikohteet
-
-  * Riski -> Testaustarve
-  * Vaatimus -> Testaustarve
 
 
 
