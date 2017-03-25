@@ -13,7 +13,7 @@ Tämä on harjoitustyön etusivu
 ### Tiedot
 
 * Slack: zdimbba / Github: zdimbba
-* Versionumero 0.1
+* Versionumero 1.0
 * [Linkki vaatimusmäärittelyyn](vaatimusmaarittely)
 
 
