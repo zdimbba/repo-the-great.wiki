@@ -129,13 +129,13 @@ Oppilas on saanut tehtäväkseen opinnäytetyön tilaajalta. Työn tehtyään op
 
 ### Testattavuus
 
-| Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
+| Id | Vaatimuksen kuvaus | kategoria |
 |:-:|:-:|:-:|:-:|
-| REQ00x | Vaatimus? | Testattavuus | Kuka vastaa | 
-| REQ00x | Vaatimus? | Testattavuus | Kuka vastaa | 
-| REQ00x | Vaatimus? | Testattavuus | Kuka vastaa | 
-| REQ00x | Vaatimus? | Testattavuus | Kuka vastaa | 
-| REQ00x | Vaatimus? | Testattavuus | Kuka vastaa | 
+| SK01 | [Ruuhkanhallinta](testi1) | Suorituskyky | 
+| ETV01 | [Selaimet](testi2) | Ei toiminnallinen vaatimus |
+| TV01 | [Kuittaus](testi3) | Toiminnallinen vaatimus |
+| TV05 | [Oppilas muuttaa tietoja](testi4) | Toiminnallinen vaatimus |
+| TV06 | [Opinnäytetyön poisto](testi5) | Toiminnallinen vaatimus | 
 
 
 
