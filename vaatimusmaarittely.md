@@ -11,6 +11,7 @@
 * [Yleiset toiminnalliset vaatimukset](#palveluun-liittyv%C3%A4t-toiminnalliset-vaatimukset-functional-requirements)
 * [Yleiset ei-toiminnalliset vaatimukset](#palveluun-liittyv%C3%A4t-ei-toiminnalliset-vaatimukset-non-functional-requirements)
 * [Palvelu MockUp](#palvelu-mockup-prototyyppi)
+* [Touchpoint]()
 * [Tärkeimmät ominaisuudet](#t%C3%A4rkeimm%C3%A4t-tunnistetut-ominaisuudet-features)
 * [Testauksen vaatimukset](#testauksen-vaatimukset-testing-requirements)
 * [Lähteet](#dokumentit-standardit-ja-l%C3%A4hteet)
@@ -112,6 +113,14 @@ Oppilas on saanut tehtäväkseen opinnäytetyön tilaajalta. Työn tehtyään op
 
 
 [OPN-prototyyppi](https://www.fluidui.com/editor/live/preview/p_It2TBr1bGyev085UGlU9rSuH8fC92uWA.1490442015779)
+
+
+
+## Touchpoint
+
+
+![](http://imgur.com/a/l3v29.png)
+
 
 
 ## Tärkeimmät tunnistetut ominaisuudet (Features)
