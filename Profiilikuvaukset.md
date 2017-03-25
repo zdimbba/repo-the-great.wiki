@@ -55,3 +55,43 @@ Mahdollinen asiakas
 ### Välineet ja vehkeet:
 
 Taustalla jylläävät JAMKin suuret resurssit.
+
+# "Oiva" Opettaja.
+
+![](http://static.tvtropes.org/pmwiki/pub/images/principal-victoria_8123.jpg)
+
+  * Arvostelija ja työn seuraaja.
+  * Noin 30-40-vuotias Herra\Rouva Opettaja. 
+  * Opettaa JAMKissa. Saa koulutusvastaavalta määräyksen arvioida opinnäytetyö. Rakastaa työtään.
+
+  * Arvo: Vaikuttaja.
+
+
+### Ryhmä/segmentti:
+
+Mahdollinen asiakas
+
+### Välineet ja vehkeet:
+
+Hänenkin taustallaan jylläävät JAMKin suuret resurssit.
+
+
+
+# "Harri" Hakkeri
+
+![](http://vignette2.wikia.nocookie.net/villains/images/8/80/S01e08_480.jpg/revision/latest/scale-to-width-down/250?cb=20120427182707.png)
+
+  * Ihmiskunnan lahja internetille.
+  * Noin 20-30-vuotias Herra\Rouva. 
+  * On sitä mieltä että "korporaatiot on syvältä" ja tekee mielestään ihmiskunnalle palveluksen hakkeroimalla suosituimpia palveluita ja/tai yritysten sisäisiä verkkoja. Todellisuudessa aiheuttaa mittavat vahingot. 
+
+  * Arvo: Uhka
+
+
+### Ryhmä/segmentti:
+
+Uhka
+
+### Välineet ja vehkeet:
+
+Madoilla ja viruksilla tartutettujen koneiden orjattu suorituskyky. Tämä "botti verkko" voi olla suurikin.
