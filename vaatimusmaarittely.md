@@ -110,7 +110,7 @@ Oppilas on saanut tehtäväkseen opinnäytetyön tilaajalta. Työn tehtyään op
 ## Palvelu MockUp-prototyyppi
 
 
-[OPN-prototyyppi KESKEN](https://www.fluidui.com/editor/live/livePreview/cF9JdDJUQnIxYkd5ZXYwODVVR2xVOXJTdUg4ZkM5MnVXQQ==)
+[OPN-prototyyppi](https://www.fluidui.com/editor/live/preview/p_It2TBr1bGyev085UGlU9rSuH8fC92uWA.1490442015779)
 
 
 ## Tärkeimmät tunnistetut ominaisuudet (Features)
