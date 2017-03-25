@@ -130,7 +130,7 @@ Oppilas on saanut tehtäväkseen opinnäytetyön tilaajalta. Työn tehtyään op
 ### Testattavuus
 
 | Id | Vaatimuksen kuvaus | kategoria |
-|:-:|:-:|:-:|:-:|
+|:-:|:-:|:-:|
 | SK01 | [Ruuhkanhallinta](testi1) | Suorituskyky | 
 | ETV01 | [Selaimet](testi2) | Ei toiminnallinen vaatimus |
 | TV01 | [Kuittaus](testi3) | Toiminnallinen vaatimus |
