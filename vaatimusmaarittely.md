@@ -119,7 +119,7 @@ Oppilas on saanut tehtäväkseen opinnäytetyön tilaajalta. Työn tehtyään op
 ## Touchpoint
 
 
-![](<blockquote class="imgur-embed-pub" lang="en" data-id="a/2ZMeQ"><a href="//imgur.com/2ZMeQ"></a></blockquote><script async src="//s.imgur.com/min/embed.js" charset="utf-8"></script>)
+<blockquote class="imgur-embed-pub" lang="en" data-id="a/2ZMeQ"><a href="//imgur.com/2ZMeQ"></a></blockquote><script async src="//s.imgur.com/min/embed.js" charset="utf-8"></script>
 
 
 
